@@ -1,4 +1,4 @@
-### Model, View, Controller
+Design pattern used is Model, View, Controller
 
 models
 * card.py
