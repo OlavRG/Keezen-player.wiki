@@ -1,16 +1,16 @@
 Design pattern used is Model, View, Controller
 
-models
+Models
 * card.py
 * pawn.py
 * game_info.py
 * player.py
 * network.py
 
-views:
+Views:
 * client_view.py
 
-controllers:
+Controllers:
 * client.py
 * server.py
 
@@ -19,9 +19,6 @@ Controller helper functions
 * card_play_logic
 * is_card_play_legal.py
 * keezen_bot.py
-
-Thrash:
-* board_state_format.py
 
 Files in progress
 * board_state_niche_tester.py --> unit test for keezen_bot.py
