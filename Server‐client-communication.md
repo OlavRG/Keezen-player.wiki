@@ -13,10 +13,15 @@ For sending a message, the protocal is:
 For receiving a message it is easier to read the example code.
 
 ## Headers and content
-Messages are split in headers and content, like `{"header": 'view_board_state', "content": board_states}`
+Messages are split in headers and content, like `{"header": 'board_state', "content": board_state}`
 
-The header indicates the intent of the sender, and triggers the appropriate action at the receiver. All headers are agreed beforehand by server and client and should be finalized in this API.
-Content can be any data, for example a board state dictionary that the server sends to the client.
+The header indicates the intent of the sender and tells the receiver the type of content in the message. All headers are agreed beforehand by server and client and should be finalized in this API. Content can be any data.
+
+Some examples of messages:
+
+    {"header": 'request_board_state', "content": ''}    # Client requests to see the board state from the server
+    {"header": 'board_state', "content": board_state}    # Server sends a board state to a player
+    {"header": 'card_play', "content": card_play}    # Client sends their move to the server
 
 ## Client example code:
 
